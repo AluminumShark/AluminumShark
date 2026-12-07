@@ -26,6 +26,10 @@ Outside work, I maintain Python packages and teach hands-on AI workshops at **NT
 
 [![PyPI](https://img.shields.io/pypi/v/sdid?logo=pypi&logoColor=white&style=flat-square&color=blue)](https://pypi.org/project/sdid/) [![Total Downloads](https://img.shields.io/pepy/dt/sdid?logo=pypi&logoColor=white&style=flat-square&color=orange&label=total%20downloads)](https://pepy.tech/projects/sdid)
 
+A Python package implementing the **SDID estimator** for causal inference and policy evaluation, built out of my quantitative research interests and published on PyPI.
+
+`pip install sdid`
+
 ### [lockwalk](https://github.com/AluminumShark/lockwalk) — Authorization Testing for AI Agents
 
 [![PyPI](https://img.shields.io/pypi/v/lockwalk?logo=pypi&logoColor=white&style=flat-square&color=blue)](https://pypi.org/project/lockwalk/) [![Total Downloads](https://img.shields.io/pepy/dt/lockwalk?logo=pypi&logoColor=white&style=flat-square&color=orange&label=total%20downloads)](https://pepy.tech/projects/lockwalk)
@@ -38,10 +42,6 @@ An **alpha-stage Python toolkit** for testing the authorization setup around AI 
 
 A hands-on **NTU AI Club** workshop I co-developed and teach, covering LangGraph workflows, tool calling, Agent Skills, and tool-permission safety. Includes runnable **Google Colab notebooks, slides, practical exercises, and an [English edition](https://github.com/AluminumShark/langgraph-skills-workshop/blob/main/en/README.md)**.
 
-
-A Python package implementing the **SDID estimator** for causal inference and policy evaluation, built out of my quantitative research interests and published on PyPI.
-
-`pip install sdid`
 
 ### [Carbon Emissions Trading Experiment](https://github.com/AluminumShark/Carbon-Emissions-Trading-Experiment) — Real-Time Market Simulation
 
